@@ -1,0 +1,700 @@
+{
+  "fecha": "2026-12-26",
+  "entorno": "Chromium 156.0.8078.4 · Windows",
+  "version": "3.0.0",
+  "resumen": {
+    "enlaces": 14,
+    "descargas": 52,
+    "bytes": 160215428,
+    "mp4_con_huella_coincidente": 13,
+    "jpeg": 37,
+    "decodificados": 50,
+    "archivos_de_notas_con_sha256_contrastado": 38,
+    "paquetes_zip": 2,
+    "entradas_zip_comprobadas": 38,
+    "errores": 0
+  },
+  "casos": [
+    {
+      "enlace": 1,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_01.mp4",
+          "bytes": 23018613,
+          "sha256": "f423ce8f7c8e995c5147f7cc23c286fc202f54f57e4dfbeb314cc4f9fd6ef254",
+          "pixeles": [
+            1080,
+            1920
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 61467,
+          "cuadros": 1844,
+          "variantes_mp4": 11,
+          "file_hash_verificado": "7c7499bcaebc72a081edc14c9dab4148"
+        }
+      ]
+    },
+    {
+      "enlace": 2,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_02.mp4",
+          "bytes": 1680337,
+          "sha256": "ec6fd6d74628dbda12b5e2fe1148a9c18c3399ce59997b418e99f1281c0399f3",
+          "pixeles": [
+            1920,
+            1080
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 10800,
+          "cuadros": 324,
+          "variantes_mp4": 12,
+          "file_hash_verificado": "a2e37d88f8350211ba1a25357f5ac0fb"
+        }
+      ]
+    },
+    {
+      "enlace": 3,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_03.mp4",
+          "bytes": 20498072,
+          "sha256": "be65276490b141d2889776e8135bd02ae7ac34411ef29748f497d6e676b822d9",
+          "pixeles": [
+            2160,
+            3840
+          ],
+          "codec": "hevc",
+          "audio": "aac",
+          "fps_promedio": 60,
+          "duracion_ms": 21244,
+          "cuadros": 1274,
+          "variantes_mp4": 15,
+          "file_hash_verificado": "fd2ee34220fd8a56ef5d61893db02b65"
+        }
+      ]
+    },
+    {
+      "enlace": 4,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_04.mp4",
+          "bytes": 4709971,
+          "sha256": "1c0718f2ef5009b87cb590dc485ccad23bd76c3122913f9aa173468fc1c588d3",
+          "pixeles": [
+            3840,
+            2160
+          ],
+          "codec": "hevc",
+          "audio": "aac",
+          "fps_promedio": 60,
+          "duracion_ms": 6755,
+          "cuadros": 404,
+          "variantes_mp4": 13,
+          "file_hash_verificado": "ba910d79d1c3b46a427b5aee70e6ac3e"
+        }
+      ]
+    },
+    {
+      "enlace": 5,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_05.mp4",
+          "bytes": 24222677,
+          "sha256": "9ed48d6c0ae9ed24a1b0cf20f5fcd8bab2e204c6150fab966031c69779911846",
+          "pixeles": [
+            1080,
+            1920
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 69233,
+          "cuadros": 2077,
+          "variantes_mp4": 13,
+          "file_hash_verificado": "736c50d6cecb074d43740cc7b51f459d"
+        }
+      ]
+    },
+    {
+      "enlace": 6,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_06.mp4",
+          "bytes": 1239806,
+          "sha256": "75afe6690ce3133d1edc19a9d5e30eb6a434fcb095d836d3310d258ca851cccc",
+          "pixeles": [
+            1920,
+            1080
+          ],
+          "codec": "hevc",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 6567,
+          "cuadros": 197,
+          "variantes_mp4": 15,
+          "file_hash_verificado": "277b12c7c5c9dfd53512876721564dcd"
+        }
+      ]
+    },
+    {
+      "enlace": 7,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_07.mp4",
+          "bytes": 26790477,
+          "sha256": "80bb0dd9294566262a480770c091d11b1a47f7f2177f54db31755fdce875b621",
+          "pixeles": [
+            1440,
+            1080
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 149733,
+          "cuadros": 4492,
+          "variantes_mp4": 14,
+          "file_hash_verificado": "e5b2dae8bafa4f19acb1de732db5de56"
+        }
+      ]
+    },
+    {
+      "enlace": 8,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_08.mp4",
+          "bytes": 1279582,
+          "sha256": "dba4ec38d52970b645e546037135565e1646a24fd1ac2a540d27975ac9b5d3a9",
+          "pixeles": [
+            1440,
+            1080
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 13117,
+          "cuadros": 393,
+          "variantes_mp4": 12,
+          "file_hash_verificado": "1bd169517bf323da3d26b429145521ff"
+        }
+      ]
+    },
+    {
+      "enlace": 9,
+      "tipo": "nota",
+      "archivos": [
+        {
+          "archivo": "img_01.jpg",
+          "bytes": 624677,
+          "sha256": "0334ca760d0bee4077d7eaba1c32f884f2df196c57d94028e13e64a7a600946d",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            2160,
+            2880
+          ]
+        },
+        {
+          "archivo": "img_02.jpg",
+          "bytes": 651852,
+          "sha256": "9fbd8ed698ef8475b130ce394ad2d960efd3a56232b2ad7e8c70b59c5b35305a",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            2160,
+            2880
+          ]
+        },
+        {
+          "archivo": "img_03.jpg",
+          "bytes": 617907,
+          "sha256": "2979c3cb6a09b328820240ff39265e964fe02033cb5fecb038d2773bbd4421f2",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            2880,
+            2160
+          ]
+        },
+        {
+          "archivo": "img_04.jpg",
+          "bytes": 598885,
+          "sha256": "bb763edf70095f3fad29c8d3278a2352b37253721724c52b1b9922ff0ba1e7b5",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            2160,
+            2880
+          ]
+        },
+        {
+          "archivo": "img_05.jpg",
+          "bytes": 296616,
+          "sha256": "3373c4de102a099d2098b7ef0232589ac2eda779b5dc6c7c40af8bd9c62cd333",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            2880,
+            2160
+          ]
+        },
+        {
+          "archivo": "img_06.jpg",
+          "bytes": 562352,
+          "sha256": "c2f2e484c514379211535fe507ff8e30c82bf6b6c794750b593590b6c374a204",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            2880,
+            2160
+          ]
+        },
+        {
+          "archivo": "img_07.jpg",
+          "bytes": 931893,
+          "sha256": "c510bb31eeb5f2177d03a0cc1d6b944441ba655caaaaaa514dcad63c42f0a563",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            2880,
+            2160
+          ]
+        },
+        {
+          "archivo": "live_07.mp4",
+          "bytes": 544156,
+          "sha256": "f9879832b07468eb9c8573280ea74e1d2ea93963501d69f9651344d3ff024418",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            960,
+            720
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 29.663,
+          "duracion_ms": 2967,
+          "cuadros": 88,
+          "variantes_mp4": 1,
+          "file_hash_verificado": "6020c4254dc3effdbf966e18e1c67547"
+        },
+        {
+          "archivo": "douyin_note_caso_09.zip",
+          "bytes": 4829130,
+          "sha256": "9baf856f752440d4ef581624cd3f09112562a30f4ec3def512e806c0d072d2de",
+          "entradas": 8,
+          "crc_correctos": 8,
+          "identicas_a_individuales": 8,
+          "orden_correcto": true
+        }
+      ]
+    },
+    {
+      "enlace": 10,
+      "tipo": "perfil con modal",
+      "archivos": [
+        {
+          "archivo": "video_caso_10.mp4",
+          "bytes": 3716619,
+          "sha256": "0374db687b614572ba33b20f41dec45c9c7f35cee3c7ccdca08b0d7f5869173e",
+          "pixeles": [
+            1080,
+            1920
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 16133,
+          "cuadros": 484,
+          "variantes_mp4": 13,
+          "file_hash_verificado": "ce69907dabc8ccade62384ba310a43f5"
+        }
+      ]
+    },
+    {
+      "enlace": 11,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_11.mp4",
+          "bytes": 2567642,
+          "sha256": "b67d6d712d300f17b941fe51d6e09bf9e205b052a77b1e443a6c1319f339e4bb",
+          "pixeles": [
+            720,
+            1422
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 29.943,
+          "duracion_ms": 17400,
+          "cuadros": 521,
+          "variantes_mp4": 9,
+          "file_hash_verificado": "5144199dc8324bcd3b8b54a073daf92e"
+        }
+      ]
+    },
+    {
+      "enlace": 12,
+      "tipo": "video",
+      "archivos": [
+        {
+          "archivo": "video_caso_12.mp4",
+          "bytes": 29243331,
+          "sha256": "5b790a74446e2733bd72c97b08d067f4b4d632229398dbafdbfd155c55a81610",
+          "pixeles": [
+            1080,
+            1920
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 201269,
+          "cuadros": 6038,
+          "variantes_mp4": 13,
+          "file_hash_verificado": "b4c5004c8a1ef35ad3252ecd651ae813"
+        }
+      ]
+    },
+    {
+      "enlace": 13,
+      "tipo": "perfil con modal",
+      "archivos": [
+        {
+          "archivo": "video_caso_13.mp4",
+          "bytes": 3231935,
+          "sha256": "22c21f9baca9abc926c519da23ffa2593bdc1a6cff668adee247772645c3b1ad",
+          "pixeles": [
+            1080,
+            1920
+          ],
+          "codec": "h264",
+          "audio": "aac",
+          "fps_promedio": 30,
+          "duracion_ms": 18867,
+          "cuadros": 566,
+          "variantes_mp4": 12,
+          "file_hash_verificado": "cb06af6f5c5c1ff3b9ef686e0fc31e1d"
+        }
+      ]
+    },
+    {
+      "enlace": 14,
+      "tipo": "nota",
+      "archivos": [
+        {
+          "archivo": "img_01.jpg",
+          "bytes": 188301,
+          "sha256": "73d2a69899ac109bfde0d1d3a2d6ef5f1a6b85fa76cb284e6f67873aea723f1a",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1080,
+            1080
+          ]
+        },
+        {
+          "archivo": "img_02.jpg",
+          "bytes": 117351,
+          "sha256": "9d49726e208e531afd8e9bf271f7d5559e00ed36066d5fc15bf5e5d1d6acd4fb",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1080,
+            1064
+          ]
+        },
+        {
+          "archivo": "img_03.jpg",
+          "bytes": 56030,
+          "sha256": "ea5be6123e96e86412eeefce5783eb12497f591b81762aff65f199e82b7cfa12",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            720,
+            704
+          ]
+        },
+        {
+          "archivo": "img_04.jpg",
+          "bytes": 148244,
+          "sha256": "2269475da6d48aec9bf3b9a1ab4cee34a559823397de8134478706dc82f3f7af",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1170,
+            1154
+          ]
+        },
+        {
+          "archivo": "img_05.jpg",
+          "bytes": 50767,
+          "sha256": "6eb018b9d3c38ab66bfbda09b92162343b2fd1ce9aa0e714d955594cd81aa324",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            720,
+            722
+          ]
+        },
+        {
+          "archivo": "img_06.jpg",
+          "bytes": 198962,
+          "sha256": "b6fcdc20d747a54bc2769d5c1c091ab39a0ac898746829333c27e0c8b3d4e9a4",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1080,
+            1080
+          ]
+        },
+        {
+          "archivo": "img_07.jpg",
+          "bytes": 216772,
+          "sha256": "6bb857ea7da99fa4ec59b3df27f2fff500c33e2967620ceb440cb530e8634c6b",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1080,
+            1080
+          ]
+        },
+        {
+          "archivo": "img_08.jpg",
+          "bytes": 52951,
+          "sha256": "18cc2973cef55bc916b5dc5f4c39bdbeffe78026b4cc6ac8760b8370e607f577",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1080,
+            1080
+          ]
+        },
+        {
+          "archivo": "img_09.jpg",
+          "bytes": 63927,
+          "sha256": "0f66c8f3f006fbf242433fa840c6143ad241dcef1a14e577ad4e43bf1365b5b2",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            720,
+            704
+          ]
+        },
+        {
+          "archivo": "img_10.jpg",
+          "bytes": 62529,
+          "sha256": "db950bfa111cbda797f5f04bbde8dc262ef2b07ff3f7da890569f728cc151e7e",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            720,
+            722
+          ]
+        },
+        {
+          "archivo": "img_11.jpg",
+          "bytes": 96752,
+          "sha256": "44e09da4ff764811fb7c4801a9f288efe0584061febc3d0ad95e8aff31b75489",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1200,
+            1104
+          ]
+        },
+        {
+          "archivo": "img_12.jpg",
+          "bytes": 98610,
+          "sha256": "844e971fa15b25087afe7d1799d51c892453414e056a361a5e640228bd76411e",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1200,
+            1190
+          ]
+        },
+        {
+          "archivo": "img_13.jpg",
+          "bytes": 176781,
+          "sha256": "e945b5d8550534571223b437576abd35f53f61563b98754e8b7f77e8b2904eed",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1200,
+            1180
+          ]
+        },
+        {
+          "archivo": "img_14.jpg",
+          "bytes": 39927,
+          "sha256": "af81836ba9712fde8e3f63b440e1fafcad81f3ac440dcf6fb1ed298ab0bc846e",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            796,
+            796
+          ]
+        },
+        {
+          "archivo": "img_15.jpg",
+          "bytes": 57501,
+          "sha256": "5d04880fd4be374bc899b405c06876666dd83bad08aa32385a0e807815be9e3a",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1080,
+            1060
+          ]
+        },
+        {
+          "archivo": "img_16.jpg",
+          "bytes": 66493,
+          "sha256": "f25e4f28843d084e60161a721170f506783d5b02b5a27064815768f74f0cced6",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1078,
+            1156
+          ]
+        },
+        {
+          "archivo": "img_17.jpg",
+          "bytes": 23354,
+          "sha256": "b3fc296b04af09cf9c0dac185ca0025fcd2c33dd81bf995013b5f386925c8e7b",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            720,
+            702
+          ]
+        },
+        {
+          "archivo": "img_18.jpg",
+          "bytes": 96667,
+          "sha256": "c27a55b8d16ce8b52d05be064a4790ec8da78dbe5b7268013043195e5a45aa3f",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1080,
+            1080
+          ]
+        },
+        {
+          "archivo": "img_19.jpg",
+          "bytes": 147593,
+          "sha256": "fe7b75958efec39946a1a9765bd03bad8db27f7ecf1b0b995107f0346eacc3f2",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1078,
+            990
+          ]
+        },
+        {
+          "archivo": "img_20.jpg",
+          "bytes": 78574,
+          "sha256": "0079fb989ee23fe13f9d9d9c11f8e82546356bde353f55378b8da5da2c4aa388",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            720,
+            704
+          ]
+        },
+        {
+          "archivo": "img_21.jpg",
+          "bytes": 131375,
+          "sha256": "19dd13d6600cbc5d9d70564320bf4aaeb5f1afabaa47863b998c7678e293d79a",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            708,
+            708
+          ]
+        },
+        {
+          "archivo": "img_22.jpg",
+          "bytes": 105688,
+          "sha256": "ad8840891456ada3d3455ffce4206f9508d8912cd12cd106615c073872789fde",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1200,
+            1176
+          ]
+        },
+        {
+          "archivo": "img_23.jpg",
+          "bytes": 236159,
+          "sha256": "9d62f18e756eee56e543122b79c9b32ea3a45c4b676f599d57bebad95a92d705",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1440,
+            1920
+          ]
+        },
+        {
+          "archivo": "img_24.jpg",
+          "bytes": 252975,
+          "sha256": "b13b875d8b2fc6ccc11ba75715a5169b61d6e1cf5d4b9c275f16bd7841b532ee",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1440,
+            1920
+          ]
+        },
+        {
+          "archivo": "img_25.jpg",
+          "bytes": 182833,
+          "sha256": "9d3f5a2c84cedac220fba59d70605ffa6a032798f532227d1b6dd4eedff22925",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1440,
+            1920
+          ]
+        },
+        {
+          "archivo": "img_26.jpg",
+          "bytes": 310389,
+          "sha256": "a68e7bbf4155f73bccb767ac00510e40ee4184cf53b3c30efa07b396048d18c1",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1792,
+            828
+          ]
+        },
+        {
+          "archivo": "img_27.jpg",
+          "bytes": 335998,
+          "sha256": "3a7ed708843f8017b003d35778e02cf61c176008a28a832dcef12b6eb699861a",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1440,
+            1920
+          ]
+        },
+        {
+          "archivo": "img_28.jpg",
+          "bytes": 327248,
+          "sha256": "b76d67965feec135e96ea4b306097992c2317e503f4f56a3d21ff52fb0841457",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1440,
+            1920
+          ]
+        },
+        {
+          "archivo": "img_29.jpg",
+          "bytes": 68090,
+          "sha256": "ce57fb413ee3a295c41a9d3af9ea18c83d7da51fa29e7691999e1b6a8ac2bacf",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            828,
+            1792
+          ]
+        },
+        {
+          "archivo": "img_30.jpg",
+          "bytes": 189157,
+          "sha256": "4f820335bcecb3750e039c899ff50365f4f4fbcfae883e8902d57c54b9cdc2bd",
+          "sha256_origen_coincide": true,
+          "pixeles": [
+            1440,
+            1920
+          ]
+        },
+        {
+          "archivo": "douyin_note_caso_14.zip",
+          "bytes": 4180900,
+          "sha256": "620101487cb5db7d394f54c159939b8c0674534239a31f12c997eec6461a685f",
+          "entradas": 30,
+          "crc_correctos": 30,
+          "identicas_a_individuales": 30,
+          "orden_correcto": true
+        }
+      ]
+    }
+  ]
+}

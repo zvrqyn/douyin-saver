@@ -1,0 +1,35 @@
+{
+  "manifest_version": 3,
+  "name": "抖音セーバー",
+  "version": "3.0.0",
+  "minimum_chrome_version": "116",
+  "description": "Save videos, photos, and Live Photos from the current Douyin post individually or in a ZIP file.",
+  "permissions": ["storage", "scripting", "downloads", "offscreen"],
+  "host_permissions": [
+    "https://www.douyin.com/*",
+    "https://*.douyinpic.com/*",
+    "https://*.douyinvod.com/*",
+    "https://*.zjcdn.com/*"
+  ],
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "action": {
+    "default_title": "抖音セーバー",
+    "default_popup": "ui/popup.html"
+  },
+  "background": { "service_worker": "core/worker.js", "type": "module" },
+  "content_scripts": [{
+    "matches": ["https://www.douyin.com/*"],
+    "run_at": "document_idle",
+    "js": ["core/route.js", "ui/icons.js", "ui/motion.js", "ui/gestures.js", "ui/transfers.js",
+      "ui/toolbar.js", "ui/panel.js", "ui/anchor.js", "ui/page.js"]
+  }],
+  "web_accessible_resources": [{
+    "resources": ["ui/skin.css"],
+    "matches": ["https://www.douyin.com/*"]
+  }]
+}

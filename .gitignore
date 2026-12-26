@@ -1,0 +1,22 @@
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Development and packaged builds
+node_modules/
+coverage/
+test-results/
+playwright-report/
+*.zip
+*.crx
+*.log
+*.mp4
+*.webm
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
